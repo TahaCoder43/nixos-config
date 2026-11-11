@@ -40,6 +40,7 @@ in
     ./modules/n8n.nix
     ./modules/flameshot.nix
     ./modules/keyd.nix
+    ./modules/alarms.nix
     ./modules/sudo-rules.nix
     ./modules/voxd.nix
     ./modules/docker.nix
@@ -210,6 +211,7 @@ in
 
     # Utility tools and important libraries
     aria2
+    at
     dig
     evtest
     exiftool

@@ -264,7 +264,8 @@
         "nixpkgs26": "nixpkgs26",
         "nur": "nur",
         "translate-onscreen-arabic": "translate-onscreen-arabic",
-        "unstable": "unstable"
+        "unstable": "unstable",
+        "updated-unstable": "updated-unstable"
       }
     },
     "systems": {
@@ -346,6 +347,22 @@
         "owner": "NixOS",
         "repo": "nixpkgs",
         "rev": "62c8382960464ceb98ea593cb8321a2cf8f9e3e5",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "updated-unstable": {
+      "locked": {
+        "lastModified": 1796087880,
+        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
         "type": "github"
       },
       "original": {

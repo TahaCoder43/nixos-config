@@ -3,6 +3,7 @@
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-25.05";
     unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
+    updated-unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
     nixpkgs26.url = "github:NixOS/nixpkgs/nixos-26.05";
     translate-onscreen-arabic = {
       url = "github:TahaCoder43/TranslateArabicOnScreen";
@@ -33,6 +34,7 @@
       home-manager,
       llm-agents,
       unstable,
+      updated-unstable,
       nixpkgs26,
       # tunnelmole,
       ...
@@ -47,6 +49,10 @@
             config.allowUnfree = true;
           };
           nixpkgs26 = import nixpkgs26 {
+            inherit system;
+            config.allowUnfree = true;
+          };
+          updated-unstable = import updated-unstable {
             inherit system;
             config.allowUnfree = true;
           };

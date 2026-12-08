@@ -8,6 +8,7 @@
   inputs,
   pkgs-unstable,
   nixpkgs26,
+  updated-unstable,
   ...
 }:
 
@@ -231,6 +232,7 @@ in
     openvpn
     p7zip
     pciutils # provides lspci command to show usb device information
+    rnote
     smartmontools # hard disk smart test runner
     steam-run
     unrar
@@ -238,8 +240,9 @@ in
     wireguard-tools
     wl-clipboard
     wlr-randr
+    xournalpp
     ydotool
-    nixpkgs26.yt-dlp
+    updated-unstable.yt-dlp
 
     # GUIs, icon packs, layouts
     # (android-studio.overrideAttrs (

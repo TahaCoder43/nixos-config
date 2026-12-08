@@ -2,13 +2,13 @@
 let
   easy-arabic-keyboard-layout = pkgs.stdenvNoCC.mkDerivation {
     pname = "easy-arabic-keyboard-layout";
-    version = "1.0";
+    version = "1.1";
 
     src = pkgs.fetchFromGitHub {
       owner = "TahaCoder43";
       repo = "easy-arabic-keyboard-layout";
-      rev = "a96ee639180041750298ff1c13e36c645ef09eea";
-      hash = "sha256-qQRH2bKALIHYExfLKLDNO9UEJXoAuDLZG8um50yqmBI=";
+      rev = "927e4d6bf1590393aa28a8adc99b50ff1c40f70e";
+      hash = "sha256-6wIWRyBMnIs12qojIZ/EI7uEju5hjpWyMwNzLouGQlI=";
     };
 
     dontBuild = true;

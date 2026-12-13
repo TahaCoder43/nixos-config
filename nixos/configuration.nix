@@ -243,6 +243,7 @@ in
     xournalpp
     ydotool
     updated-unstable.yt-dlp
+    zenity
 
     # GUIs, icon packs, layouts
     # (android-studio.overrideAttrs (
